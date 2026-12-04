@@ -16,8 +16,8 @@ html {
 }
 body {
   font-family: 'Roboto', sans-serif;
-  color: var(--white);
-  background: var(--dark);
+  color: var(--text);
+  background: var(--white);
   line-height: 1.6;
 }
 h1,
@@ -47,13 +47,13 @@ ul {
 }
 h2 {
   font-size: clamp(1.6rem, 3vw, 2.2rem);
-  color: var(--white);
+  color: var(--dark);
   line-height: 1.2;
   margin-bottom: 0.8rem;
 }
 h3 {
   font-size: 1rem;
-  color: var(--white);
+  color: var(--dark);
 }
 .ico {
   font-size: 1.6rem;
@@ -159,17 +159,12 @@ h3 {
 }
 .info__card {
   background: var(--white);
-  color: var(--text);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
   padding: 1.8rem;
   text-align: center;
-}
-.services h2,
-.services h3 {
-  color: var(--dark);
 }
 .info__card p {
   font-size: 0.9rem;
@@ -194,7 +189,7 @@ h3 {
 .stats strong {
   display: block;
   font-size: 2.4rem;
-  color: var(--white);
+  color: var(--dark);
   line-height: 1;
 }
 .stats span {
@@ -209,7 +204,6 @@ h3 {
 /* services */
 .services {
   background: var(--bg);
-  color: var(--text);
   width: 100%;
   max-width: none;
   padding: 4rem 4%;
@@ -294,7 +288,7 @@ h3 {
 .rating strong {
   display: block;
   font-size: 3rem;
-  color: var(--white);
+  color: var(--dark);
   line-height: 1.1;
 }
 .stars {
@@ -416,7 +410,6 @@ h3 {
 }
 .modal__box {
   background: var(--white);
-  color: var(--text);
   padding: 2rem;
   width: min(420px, 100%);
   position: relative;
@@ -440,7 +433,6 @@ h3 {
   color: var(--gold-d);
 }
 .modal h2 {
-  color: var(--dark);
   margin-bottom: 1rem;
 }
 .modal__ok {
@@ -759,7 +751,7 @@ body {
   font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--gold);
+  color: var(--dark);
 }
 .features h3::after {
   content: '';
@@ -779,7 +771,6 @@ body {
 }
 .info__card h3 {
   font-size: 1.05rem;
-  color: var(--dark);
 }
 .info__card h3::after {
   content: '';
